@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Birthday Surprise 💖</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- PAGE 1 (QR landing page) -->
+<div id="page1" class="page active">
+    <h1>Scan Complete 🎉</h1>
+    <button onclick="goToPage2()">Open Surprise 💖</button>
+</div>
+
+<!-- PAGE 2 (FIRST IMAGE) -->
+<div id="page2" class="page">
+    <img src="./card1.jpg.jpg">
+    <br><br>
+    <button onclick="showHearts()">Sending Hugs 💕</button>
+</div>
+
+<!-- PAGE 3 (MESSAGE PAGE) -->
+<div id="page3" class="page">
+    <img src="./card2.jpg.jpg" onclick="goToPage4()">
+</div>
+
+<!-- PAGE 4 (FINAL IMAGE) -->
+<div id="page4" class="page">
+    <img src="./card3.jpg.jpg">
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
